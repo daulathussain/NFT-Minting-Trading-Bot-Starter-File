@@ -2,7 +2,7 @@
 
 Build & Deploy NFT Minting Trading Bot | Node.js + JavaScript | Create Your Own Minting Bot
 
-![alt text]()
+![alt text](https://www.daulathussain.com/wp-content/uploads/2025/08/Build-Deploy-NFT-Minting-Trading-Bot-Node.js-JavaScript-Create-Your-Own-Minting-Bot.jpeg)
 
 ## Instruction
 
