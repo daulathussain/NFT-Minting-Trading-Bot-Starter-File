@@ -12,7 +12,7 @@ Kindly follow the following Instructions to run the project in your system and i
 
 #### Setup Video
 
-- [Final Code Setup video]()
+- [Final Code Setup video](https://youtu.be/cDsfn9wur38?si=L3TY3wvW2UGZKBM1)
 
 Want to automate your NFT minting and trading? In this tutorial, I’ll show you how to build and deploy your own NFT Minting Trading Bot using Node.js and JavaScript. We’ll cover everything from setup to coding the core bot logic, connecting with blockchain networks, and executing trades automatically.
 
